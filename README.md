@@ -138,3 +138,9 @@ This assignment demonstrates the four main OOP principles:
 4. **Abstraction:** Hides implementation details and exposes essential features.
 
 These principles make Java programs more secure, reusable, flexible and easier to maintain.
+
+#**HOW AI WAS USED IN THIS ASSIGNMENT**
+AI was used in various ways in this assignment. These ways include;
+1. In some cases where I wasn't sure whether to create a subclass or not, AI assisted me.
+2. I also used ask AI to give me how my code was supposed to look like using other examples in cases where I had some syntax errors
+3. finally AI assistance was used when I had an error pushing my Work to github. 
