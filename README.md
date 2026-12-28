@@ -1,6 +1,5 @@
 # dcit201-assignment1-java--22448160-
 Assignment 1 DCIT 201 on java
-# JAVA OOP ASSIGNMENT
 
 ## QUESTION 1: ENCAPSULATION – MOBILE MONEY WALLET
 
